@@ -1,10 +1,10 @@
 {
- "version": 202,
- "app": 162,
- "app_name": "2.61",
- "note": "修正万汇阁单价读错、鱼箱容量识别；新增序列号授权与自动更新",
- "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.61/GameHelper.apk",
- "apk_sha256": "b84496a5ee578c2d709660f53ab7e470d5464337b75c2105fcde6ae0cf86635b",
+ "version": 203,
+ "app": 163,
+ "app_name": "2.62",
+ "note": "修正鱼箱容量识别",
+ "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.62/GameHelper.apk",
+ "apk_sha256": "4716f5312cde333cb4e522e007765b5c933a19cdb9600b80fdc55f16cf714a52",
  "files": {
   "tasks.json": "3deaeffe8fb49e89e3d0a9c87daea4b3b312ca37877d49b5e61b2701c20b1564",
   "templates/ask_leaf0.png": "41d13abd3b308feb1a1cb831fab197dad47cd3759fa330116c34692c09d74e5a",
