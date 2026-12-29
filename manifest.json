@@ -1,10 +1,10 @@
 {
- "version": 212,
- "app": 168,
- "app_name": "2.67",
- "note": "· 设置菜单只保留更新相关：检查更新、版本更新历史、更新地址；点开版本可查看该版本的更新内容\n· 悬浮图标退出后，重新打开软件自动显示\n· 修复钓鱼进度条变黄后不再跟鱼，浮块全程覆盖小鱼\n· 修复钓鱼结算页未识别，钓一次就退出\n· 修复家族论战中对手外观遮挡文字时停止不动\n· 家族论战：战力不超过自身的对手均可挑战（上限默认 1 倍，可调），优先挑战战力最高的",
- "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.67/GameHelper.apk",
- "apk_sha256": "79970cc1bf7624acd0c20645c88d6eec4012e2d893e79fda944db2d4eb32168b",
+ "version": 213,
+ "app": 169,
+ "app_name": "2.68",
+ "note": "· 武馆、皇城守护只查看最上面一条挑战记录：为被攻击时反击该对手，否则不反击",
+ "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.68/GameHelper.apk",
+ "apk_sha256": "1c031877945b29bc8d699858415b57a86b7c52fc0df94e9fd7745e112df2f50d",
  "files": {
   "tasks.json": "ae2134cf2c6154732b3234a883980a74198fa414210cc5a8f56b2dc77eb97dd4",
   "templates/ask_leaf0.png": "41d13abd3b308feb1a1cb831fab197dad47cd3759fa330116c34692c09d74e5a",
