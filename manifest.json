@@ -1,12 +1,12 @@
 {
- "version": 213,
- "app": 169,
- "app_name": "2.68",
- "note": "· 武馆、皇城守护只查看最上面一条挑战记录：为被攻击时反击该对手，否则不反击",
- "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.68/GameHelper.apk",
- "apk_sha256": "1c031877945b29bc8d699858415b57a86b7c52fc0df94e9fd7745e112df2f50d",
+ "version": 214,
+ "app": 170,
+ "app_name": "2.69",
+ "note": "· 更新时在屏幕中间显示提示：正在更新中、更新到的版本、下载进度，完成后提示当前版本\n· 修复大嘴兽喂鱼进不去鱼塘\n· 大嘴兽过夜喂鱼改为自动计算：为红色鱼预留进食时间，来不及时自动降低品质，不再需要设置\n· 皇城、武馆未挑战时名次读数异常不再误判为已进前 10",
+ "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.69/GameHelper.apk",
+ "apk_sha256": "8e08e5ba710b41bf433a6a801302790578b9ba6522beced46abcaeb336838b07",
  "files": {
-  "tasks.json": "ae2134cf2c6154732b3234a883980a74198fa414210cc5a8f56b2dc77eb97dd4",
+  "tasks.json": "eaea543eeb2e4076a1f78c6a358a80113e0a2c187e54b949846e371cd807792e",
   "templates/ask_leaf0.png": "41d13abd3b308feb1a1cb831fab197dad47cd3759fa330116c34692c09d74e5a",
   "templates/back_event.png": "a6702aa51714ceef3af416b5d6e292de95422684547a62da72fb8b75bd31bdc9",
   "templates/back_sale.png": "bef666581c530021413235758ab3fe5de826b346aacb6d2f7f09ccedc17b9a8f",
@@ -153,6 +153,6 @@
   "templates/zy_ask.png": "dadf15a9287bb36f6b4901e6121bd6a27a22df3d9b61b72845d5e8666e9c682a",
   "templates/zy_icon.png": "8563bd037f69853e74d91bd675cf5b1753e52e4a171c2fa50f5ee23f30441e18",
   "templates/zy_sweep.png": "fe4b69f0ac1a14a3d8a61d814174d2ffb304a1e94455a54bfb6015f84b134bdd",
-  "ui.json": "e106024b1c7f9cc552a8cfdf81767630cdeca73ffd44d4f804b24a4b5449132a"
+  "ui.json": "6be50a06be0c60f0f5ffafde103d873bf2f8baa449a24944e6641a3e2cd3d1c3"
  }
 }
