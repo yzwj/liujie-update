@@ -1,10 +1,10 @@
 {
- "version": 211,
- "app": 167,
- "app_name": "2.66",
- "note": "· 武馆、皇城排位取消定时：去掉「周一排位开始」，勾选后作为日常每天执行一次\n· 守护改为：先查看挑战记录，有被攻击的优先反击，按下降名次推算对手位置并核对身份；未找到对手或无记录，且排名在 10 名以外时才排位\n· 进入前 10 名，或次数用完，当日排位即完成；之后只按间隔领币（武馆 6 小时，皇城 8 小时）\n· 武馆、皇城排位中途停止时，记住当日已打场次，空闲时继续打完剩余次数\n· 排位在设定时间（默认 5 分钟）内未刷到目标，误差自动放宽 3 名再刷一轮，逐轮递增，直到匹配到可挑战的对手\n· 修复人物站位靠下时，江湖中找不到渔歌潭等建筑，导致钓鱼、大观园等任务失败\n· 新增家族论战：每日领取免费进攻号角并全部使用，优先挑战战力接近的对手，其余选择跳过，自动领取出战成就，不消耗玉叶子；挑战倍数可选 1、3、5 倍",
- "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.66/GameHelper.apk",
- "apk_sha256": "4794d61a81b7f0ed6695a5ce5b45f299ad14521600530229e06790142d1f7f5b",
+ "version": 212,
+ "app": 168,
+ "app_name": "2.67",
+ "note": "· 设置菜单只保留更新相关：检查更新、版本更新历史、更新地址；点开版本可查看该版本的更新内容\n· 悬浮图标退出后，重新打开软件自动显示\n· 修复钓鱼进度条变黄后不再跟鱼，浮块全程覆盖小鱼\n· 修复钓鱼结算页未识别，钓一次就退出\n· 修复家族论战中对手外观遮挡文字时停止不动\n· 家族论战：战力不超过自身的对手均可挑战（上限默认 1 倍，可调），优先挑战战力最高的",
+ "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.67/GameHelper.apk",
+ "apk_sha256": "79970cc1bf7624acd0c20645c88d6eec4012e2d893e79fda944db2d4eb32168b",
  "files": {
   "tasks.json": "ae2134cf2c6154732b3234a883980a74198fa414210cc5a8f56b2dc77eb97dd4",
   "templates/ask_leaf0.png": "41d13abd3b308feb1a1cb831fab197dad47cd3759fa330116c34692c09d74e5a",
@@ -153,6 +153,6 @@
   "templates/zy_ask.png": "dadf15a9287bb36f6b4901e6121bd6a27a22df3d9b61b72845d5e8666e9c682a",
   "templates/zy_icon.png": "8563bd037f69853e74d91bd675cf5b1753e52e4a171c2fa50f5ee23f30441e18",
   "templates/zy_sweep.png": "fe4b69f0ac1a14a3d8a61d814174d2ffb304a1e94455a54bfb6015f84b134bdd",
-  "ui.json": "92b50006286b7b3755cd77f6aac115a72d1bd89d31c54b815f4a22ee8de25377"
+  "ui.json": "e106024b1c7f9cc552a8cfdf81767630cdeca73ffd44d4f804b24a4b5449132a"
  }
 }
