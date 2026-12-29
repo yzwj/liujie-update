@@ -1,12 +1,12 @@
 {
- "version": 214,
- "app": 170,
- "app_name": "2.69",
- "note": "· 更新时在屏幕中间显示提示：正在更新中、更新到的版本、下载进度，完成后提示当前版本\n· 修复大嘴兽喂鱼进不去鱼塘\n· 大嘴兽过夜喂鱼改为自动计算：为红色鱼预留进食时间，来不及时自动降低品质，不再需要设置\n· 皇城、武馆未挑战时名次读数异常不再误判为已进前 10",
- "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.69/GameHelper.apk",
- "apk_sha256": "8e08e5ba710b41bf433a6a801302790578b9ba6522beced46abcaeb336838b07",
+ "version": 217,
+ "app": 171,
+ "app_name": "2.70",
+ "note": "· 大嘴兽喂鱼：每天凌晨 4 点前喂满饱腹值，时间充足时优先高品质\n· 喂满后一次性投放 5 条红色鱼，5 点前不再投喂；5 点后等红色鱼吃完（约 6 小时）再继续喂\n· 万宝大观园「放置方式」改为三选一：全部自家、自家和好友家（约 6 小时完成）、全部好友家（自家等级较低时使用）；原有设置自动转换",
+ "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.70/GameHelper.apk",
+ "apk_sha256": "4287c94dd4840d7b0252bd8ab5777abcae61d111df96dd7b2aaec3553bf7ce4a",
  "files": {
-  "tasks.json": "eaea543eeb2e4076a1f78c6a358a80113e0a2c187e54b949846e371cd807792e",
+  "tasks.json": "02b45cb4dc4e20fdad345fa3b604bdec360e3b31d6e163169bd5059a7f74dee4",
   "templates/ask_leaf0.png": "41d13abd3b308feb1a1cb831fab197dad47cd3759fa330116c34692c09d74e5a",
   "templates/back_event.png": "a6702aa51714ceef3af416b5d6e292de95422684547a62da72fb8b75bd31bdc9",
   "templates/back_sale.png": "bef666581c530021413235758ab3fe5de826b346aacb6d2f7f09ccedc17b9a8f",
@@ -153,6 +153,6 @@
   "templates/zy_ask.png": "dadf15a9287bb36f6b4901e6121bd6a27a22df3d9b61b72845d5e8666e9c682a",
   "templates/zy_icon.png": "8563bd037f69853e74d91bd675cf5b1753e52e4a171c2fa50f5ee23f30441e18",
   "templates/zy_sweep.png": "fe4b69f0ac1a14a3d8a61d814174d2ffb304a1e94455a54bfb6015f84b134bdd",
-  "ui.json": "6be50a06be0c60f0f5ffafde103d873bf2f8baa449a24944e6641a3e2cd3d1c3"
+  "ui.json": "7dd9f6788c158a3452aafdd49f49836310018a848f9207fc95af178cc11fd52b"
  }
 }

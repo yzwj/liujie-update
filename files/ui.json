@@ -1324,19 +1324,24 @@
       {
        "items": [
         {
-         "key": "guan_yuan_zi_jia",
-         "label": "仅放自家观园",
-         "type": "bool",
-         "default": false
+         "key": "guan_yuan_fang_fa",
+         "label": "放置方式",
+         "type": "choice",
+         "default": "自家和好友家",
+         "options": [
+          "全部自家",
+          "自家和好友家",
+          "全部好友家"
+         ]
         }
        ],
-       "note": "1、2 号满 6 小时后接续 3、4 号，不去好友观园"
+       "note": "自家和好友家各 2 个，约 6 小时完成；自家等级较低时选全部好友家"
       },
       {
        "items": [
         {
          "key": "guan_yuan_jia_cheng",
-         "label": "观园最低加成",
+         "label": "好友观园最低加成",
          "type": "choice",
          "default": "100",
          "options": [
@@ -1350,7 +1355,7 @@
          "unit": "%"
         }
        ],
-       "note": "自家低于此值时，4 个展品均放好友观园"
+       "note": "低于此值的好友观园不放置"
       },
       {
        "items": [
@@ -1369,23 +1374,6 @@
         }
        ],
        "note": "保护期 2 小时，到时领取并原地续展"
-      },
-      {
-       "label": "展位",
-       "items": [
-        {
-         "key": "guan_yuan_si_ren",
-         "label": "自家私人展位",
-         "type": "bool",
-         "default": true
-        },
-        {
-         "key": "guan_yuan_liang_ci",
-         "label": "每日仅两次",
-         "type": "bool",
-         "default": true
-        }
-       ]
       },
       {
        "label": "顺序",
@@ -1408,7 +1396,7 @@
       "type": "bool",
       "default": false
      },
-     "note": "喂满后自动计算过夜投放，5 点前来得及则放红色；上锁的鱼不投喂",
+     "note": "喂满后一次性投放 5 条红色鱼；上锁的鱼不投喂",
      "rows": [
       {
        "items": [
