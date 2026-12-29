@@ -1,12 +1,12 @@
 {
- "version": 209,
- "app": 166,
- "app_name": "2.65",
- "note": "· 配置文件支持导出和导入，可发给其他人使用，不含账号、密码和名单；不同版本之间通用\n· 日常页每项标出今天几点完成、做了几次\n· 任务列表底部列出「未勾选的日常」\n· 「全不选」增加确认，勾选变更写入日志\n· 修复家族拔河「报名」被误认成「已报名」，未报名\n· 修复赛季材料未刷完就显示已完成\n· 砍一刀按钮未识别时不再算完成\n· 日常结果不确定时 30 分钟后复查，不再直接算完成\n· 任务失败 3 次后改为每小时重试，不再当天放弃\n· 运行日志保存 7 天，更新或重启后仍可查看\n· 每次点击「开始」都检测更新，有新版自动更新后继续运行",
- "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.65/GameHelper.apk",
- "apk_sha256": "e38159e572c81d4fb7a490ea1e697e94e9952061a9699610ee700467cbcb82e4",
+ "version": 211,
+ "app": 167,
+ "app_name": "2.66",
+ "note": "· 武馆、皇城排位取消定时：去掉「周一排位开始」，勾选后作为日常每天执行一次\n· 守护改为：先查看挑战记录，有被攻击的优先反击，按下降名次推算对手位置并核对身份；未找到对手或无记录，且排名在 10 名以外时才排位\n· 进入前 10 名，或次数用完，当日排位即完成；之后只按间隔领币（武馆 6 小时，皇城 8 小时）\n· 武馆、皇城排位中途停止时，记住当日已打场次，空闲时继续打完剩余次数\n· 排位在设定时间（默认 5 分钟）内未刷到目标，误差自动放宽 3 名再刷一轮，逐轮递增，直到匹配到可挑战的对手\n· 修复人物站位靠下时，江湖中找不到渔歌潭等建筑，导致钓鱼、大观园等任务失败\n· 新增家族论战：每日领取免费进攻号角并全部使用，优先挑战战力接近的对手，其余选择跳过，自动领取出战成就，不消耗玉叶子；挑战倍数可选 1、3、5 倍",
+ "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.66/GameHelper.apk",
+ "apk_sha256": "4794d61a81b7f0ed6695a5ce5b45f299ad14521600530229e06790142d1f7f5b",
  "files": {
-  "tasks.json": "a8f763d00de31235b88221a099c5902928fb4dde7194716aea80fcf3b0d1e252",
+  "tasks.json": "ae2134cf2c6154732b3234a883980a74198fa414210cc5a8f56b2dc77eb97dd4",
   "templates/ask_leaf0.png": "41d13abd3b308feb1a1cb831fab197dad47cd3759fa330116c34692c09d74e5a",
   "templates/back_event.png": "a6702aa51714ceef3af416b5d6e292de95422684547a62da72fb8b75bd31bdc9",
   "templates/back_sale.png": "bef666581c530021413235758ab3fe5de826b346aacb6d2f7f09ccedc17b9a8f",
@@ -153,6 +153,6 @@
   "templates/zy_ask.png": "dadf15a9287bb36f6b4901e6121bd6a27a22df3d9b61b72845d5e8666e9c682a",
   "templates/zy_icon.png": "8563bd037f69853e74d91bd675cf5b1753e52e4a171c2fa50f5ee23f30441e18",
   "templates/zy_sweep.png": "fe4b69f0ac1a14a3d8a61d814174d2ffb304a1e94455a54bfb6015f84b134bdd",
-  "ui.json": "18321dc748f502a85a2ed75b691d094d98dbd8e332b1d2e7a133f662af8c949f"
+  "ui.json": "92b50006286b7b3755cd77f6aac115a72d1bd89d31c54b815f4a22ee8de25377"
  }
 }
