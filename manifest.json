@@ -1,10 +1,10 @@
 {
- "version": 203,
- "app": 163,
- "app_name": "2.62",
- "note": "修正鱼箱容量识别",
- "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.62/GameHelper.apk",
- "apk_sha256": "4716f5312cde333cb4e522e007765b5c933a19cdb9600b80fdc55f16cf714a52",
+ "version": 204,
+ "app": 164,
+ "app_name": "2.63",
+ "note": "· 开始运行时自动检测新版，更新后自动继续运行；运行中每 6 小时检测一次\n· 自动更新可在「账号 → 授权」中关闭\n· 修复自动钓鱼结算页未识别导致卡住\n· 修复自动钓鱼跟鱼节奏不准确",
+ "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.63/GameHelper.apk",
+ "apk_sha256": "b8b4947aef57a4b6a796b16dd67d7c31cf7138e90b5404c348321428b203e999",
  "files": {
   "tasks.json": "3deaeffe8fb49e89e3d0a9c87daea4b3b312ca37877d49b5e61b2701c20b1564",
   "templates/ask_leaf0.png": "41d13abd3b308feb1a1cb831fab197dad47cd3759fa330116c34692c09d74e5a",
