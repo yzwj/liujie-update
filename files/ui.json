@@ -3240,6 +3240,15 @@
      "kind": "license"
     }
    ]
+  },
+  {
+   "big": "账号",
+   "title": "更新日志",
+   "cards": [
+    {
+     "kind": "changes"
+    }
+   ]
   }
  ],
  "hidden": [
