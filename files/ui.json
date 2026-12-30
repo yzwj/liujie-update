@@ -530,6 +530,17 @@
     {
      "kind": "card",
      "check": {
+      "key": "you_xian_hui_qi_dan",
+      "label": "优先学习回气丹",
+      "type": "bool",
+      "default": true
+     },
+     "note": "战斗中选技能时优先，增加技能持续时间",
+     "rows": []
+    },
+    {
+     "kind": "card",
+     "check": {
       "key": "ding_shi_qi_dong",
       "label": "定时启动",
       "type": "bool",
@@ -630,7 +641,7 @@
          "default": true
         }
        ],
-       "note": "体力低于 5 时领取，单次一种，上限 50"
+       "note": "体力低于 5 时一键领取并赠送，每日一次"
       },
       {
        "items": [
@@ -673,6 +684,12 @@
        "default": true
       },
       {
+       "key": "kuai_su_you_li",
+       "label": "快速游历",
+       "type": "bool",
+       "default": true
+      },
+      {
        "key": "sai_ji_cai_liao",
        "label": "赛季材料",
        "type": "bool",
@@ -699,6 +716,44 @@
       {
        "items": [
         {
+         "key": "mo_jin_sao_dang",
+         "label": "扫荡",
+         "type": "bool",
+         "default": false
+        },
+        {
+         "key": "mo_jin_jin_du",
+         "label": "扫荡关卡",
+         "type": "choice",
+         "default": "齐云墓·普通2",
+         "options": [
+          "齐云墓·普通1",
+          "齐云墓·普通2",
+          "齐云墓·普通3",
+          "齐云墓·普通4",
+          "齐云墓·普通5",
+          "齐云墓·困难1",
+          "齐云墓·困难2",
+          "齐云墓·困难3",
+          "齐云墓·困难4",
+          "齐云墓·困难5",
+          "齐云墓·炼狱1",
+          "齐云墓·炼狱2",
+          "齐云墓·炼狱3",
+          "齐云墓·炼狱4",
+          "齐云墓·炼狱5",
+          "齐云墓·炼狱6",
+          "齐云墓·炼狱7",
+          "齐云墓·炼狱8",
+          "齐云墓·炼狱9"
+         ]
+        }
+       ],
+       "note": "未通关则正常挑战"
+      },
+      {
+       "items": [
+        {
          "key": "mo_jin_qu_she",
          "label": "背包取舍",
          "type": "choice",
@@ -719,12 +774,17 @@
          "type": "choice",
          "default": "10",
          "options": [
-          "不限",
           "5",
+          "6",
+          "7",
+          "8",
+          "9",
           "10",
-          "15",
-          "20",
-          "30"
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
          ],
          "unit": "银币"
         }
@@ -829,8 +889,20 @@
        "default": true
       },
       {
+       "key": "jia_zu_ji_si",
+       "label": "家族祭祀",
+       "type": "bool",
+       "default": true
+      },
+      {
        "key": "ji_si_bao_xiang",
        "label": "祭祀宝箱",
+       "type": "bool",
+       "default": true
+      },
+      {
+       "key": "chu_mo_wei_dao",
+       "label": "除魔卫道",
        "type": "bool",
        "default": true
       },
@@ -952,14 +1024,6 @@
        ],
        "note": "上限内优先挑战战力最高的对手，战力下降后自动改选较弱对手"
       }
-     ]
-    },
-    {
-     "kind": "todo",
-     "title": "待开发",
-     "note": "",
-     "names": [
-      "除魔卫道"
      ]
     }
    ]
@@ -1090,7 +1154,7 @@
       "type": "bool",
       "default": true
      },
-     "note": "仅执行已勾选项目",
+     "note": "每日 14:00 执行，仅执行已勾选项目",
      "rows": [],
      "groups": [
       {
@@ -1319,7 +1383,7 @@
       "type": "bool",
       "default": true
      },
-     "note": "全部高调展示，5:00 重置，每个展品每日 6 小时",
+     "note": "每日执行一次，全部高调展示，每个展品每日 6 小时",
      "rows": [
       {
        "items": [
@@ -1426,7 +1490,7 @@
       "type": "bool",
       "default": false
      },
-     "note": "使用当前渔场与当前鱼饵，鱼箱满时暂停，不售卖",
+     "note": "每次启动脚本执行一次，首次喂鱼后进行，不售卖",
      "rows": [
       {
        "items": [
@@ -1447,6 +1511,17 @@
        ]
       }
      ]
+    },
+    {
+     "kind": "card",
+     "check": {
+      "key": "diao_yu_da_sai",
+      "label": "钓鱼大赛",
+      "type": "bool",
+      "default": true
+     },
+     "note": "每周五 12:00 后执行，30 次（大赛鱼饵 30 个）",
+     "rows": []
     },
     {
      "kind": "card",

@@ -1,12 +1,12 @@
 {
- "version": 218,
- "app": 172,
- "app_name": "2.71",
- "note": "· 修复荒兽入侵打开后误判为未打开，反复排入任务列表\n· 任务列表区分「已完成」和「失败等待重试」；底部完成数只统计今天真正做完的\n· 任务失败不再显示为「今日已完成」；修复签到读数异常\n· 「优先执行」不再清空当天已完成的次数\n· 日志按账号 ID 分开保存，每次打开软件生成一份，可查看今天的日志列表和更早的日志，保留 30 天；可只看任务和错误",
- "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.71/GameHelper.apk",
- "apk_sha256": "0f64dfdd7ae7e51d83b9c5a49cfbb23e171e81a333f99fec1454298815d30985",
+ "version": 263,
+ "app": 199,
+ "app_name": "2.98",
+ "note": "· 取消战斗走位功能，深渊、精英、队员模式恢复原地作战\n· 战斗选技能优先学习「回气丹」，可在「全局 → 全局设置」关闭\n· 新增分时段执行：账号 → 配置文件 → 时段\n· 新增家族祭祀、除魔卫道\n· 武馆、皇城守护：优先反击，掉出前十名立即排位\n· 修复内存泄漏、截图越界闪退、砍一刀领取失败、大嘴兽喂鱼等问题\n完整记录见「更新日志」",
+ "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.97/GameHelper.apk",
+ "apk_sha256": "0a4d5dc8f35eb300acca38b207f50f54fb7920f15682b9be6f8962d56e26f65e",
  "files": {
-  "tasks.json": "b75c4799faa42e59665719f4151cb48c563bcc1cd3a038de9c5f724d1a0c172b",
+  "tasks.json": "0b54bd50770f2f809da44a591259ac7cac5910d7a39379cde44c32ed84b918d8",
   "templates/ask_leaf0.png": "41d13abd3b308feb1a1cb831fab197dad47cd3759fa330116c34692c09d74e5a",
   "templates/back_event.png": "a6702aa51714ceef3af416b5d6e292de95422684547a62da72fb8b75bd31bdc9",
   "templates/back_sale.png": "bef666581c530021413235758ab3fe5de826b346aacb6d2f7f09ccedc17b9a8f",
@@ -153,6 +153,6 @@
   "templates/zy_ask.png": "dadf15a9287bb36f6b4901e6121bd6a27a22df3d9b61b72845d5e8666e9c682a",
   "templates/zy_icon.png": "8563bd037f69853e74d91bd675cf5b1753e52e4a171c2fa50f5ee23f30441e18",
   "templates/zy_sweep.png": "fe4b69f0ac1a14a3d8a61d814174d2ffb304a1e94455a54bfb6015f84b134bdd",
-  "ui.json": "7dd9f6788c158a3452aafdd49f49836310018a848f9207fc95af178cc11fd52b"
+  "ui.json": "bfd41a657fc17003a191deea1e6fbbc222e8a7c95ce117365bdc0a891115c29d"
  }
 }
