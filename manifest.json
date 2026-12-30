@@ -1,10 +1,10 @@
 {
- "version": 263,
- "app": 199,
- "app_name": "2.98",
- "note": "· 取消战斗走位功能，深渊、精英、队员模式恢复原地作战\n· 战斗选技能优先学习「回气丹」，可在「全局 → 全局设置」关闭\n· 新增分时段执行：账号 → 配置文件 → 时段\n· 新增家族祭祀、除魔卫道\n· 武馆、皇城守护：优先反击，掉出前十名立即排位\n· 修复内存泄漏、截图越界闪退、砍一刀领取失败、大嘴兽喂鱼等问题\n完整记录见「更新日志」",
- "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.97/GameHelper.apk",
- "apk_sha256": "0a4d5dc8f35eb300acca38b207f50f54fb7920f15682b9be6f8962d56e26f65e",
+ "version": 264,
+ "app": 200,
+ "app_name": "2.99",
+ "note": "· 任务安排：点击任务可选择「今日不再执行」，次日 05:00 自动恢复\n· 取消战斗走位功能，深渊、精英、队员模式恢复原地作战\n· 战斗选技能优先学习「回气丹」，可在「全局 → 全局设置」关闭\n· 新增分时段执行：账号 → 配置文件 → 时段\n· 新增家族祭祀、除魔卫道\n· 武馆、皇城守护：优先反击，掉出前十名立即排位\n· 修复内存泄漏、截图越界闪退、砍一刀领取失败、大嘴兽喂鱼等问题\n完整记录见「更新日志」",
+ "apk_url": "https://github.com/yzwj/liujie-update/releases/download/v2.99/GameHelper.apk",
+ "apk_sha256": "ea29051e2f571f9188318fec8654f54f50234515b738f3c02c4db1a515c877ad",
  "files": {
   "tasks.json": "0b54bd50770f2f809da44a591259ac7cac5910d7a39379cde44c32ed84b918d8",
   "templates/ask_leaf0.png": "41d13abd3b308feb1a1cb831fab197dad47cd3759fa330116c34692c09d74e5a",
