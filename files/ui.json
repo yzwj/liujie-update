@@ -11,7 +11,7 @@
       "key": "quan_ju_shun_xu",
       "label": "执行顺序",
       "type": "words",
-      "default": "jing_ying_1 jing_ying_2 jing_ying_3 jing_ying_4 shen_yuan yi_jian_xia_yi"
+      "default": "jing_ying_1 shen_yuan yi_jian_xia_yi mi_jing_xia_yi"
      },
      "blocks": [
       {
@@ -20,7 +20,7 @@
        "items": [
         {
          "key": "jing_ying_1",
-         "label": "精英1",
+         "label": "精英",
          "type": "bool",
          "default": false
         },
@@ -86,279 +86,6 @@
         },
         {
          "key": "jing_ying_1_ci_shu",
-         "label": "",
-         "type": "choice",
-         "default": "20",
-         "options": [
-          "1",
-          "2",
-          "3",
-          "5",
-          "10",
-          "15",
-          "20",
-          "30",
-          "50",
-          "99"
-         ],
-         "unit": "次"
-        }
-       ]
-      },
-      {
-       "id": "jing_ying_2",
-       "kind": "line",
-       "items": [
-        {
-         "key": "jing_ying_2",
-         "label": "精英2",
-         "type": "bool",
-         "default": false
-        },
-        {
-         "key": "jing_ying_2_guan_qia",
-         "label": "",
-         "type": "choice",
-         "default": "22仙.枫叶谷",
-         "options": [
-          "1.杏花村",
-          "2.丐帮",
-          "3.峨眉派",
-          "4.齐云山",
-          "5.武当山",
-          "6.少林派",
-          "7.扶摇宫",
-          "8.紫禁之巅",
-          "9.凌波门",
-          "10.金刚密宗",
-          "11.昆仑",
-          "12.极乐门",
-          "13.拜火教",
-          "14.五仙教",
-          "15.水月仙源",
-          "16.蜀山",
-          "17.舍诏宝船",
-          "18.崇圣寺",
-          "19.飞狐岭",
-          "20.两界山",
-          "21仙.七玄派",
-          "22仙.枫叶谷",
-          "23仙.青云宗",
-          "24魔.鬼王殿",
-          "25仙.秦楚门",
-          "26仙.风云城",
-          "27魔.兰若寺",
-          "28仙.金山镇",
-          "29仙.武帝墓",
-          "30仙.极乐长安",
-          "31幻.墨门",
-          "32幻.血刀谷",
-          "33幻.六扇门",
-          "34幻.龙湖客栈",
-          "35幻.平海府",
-          "36幻.行侠岛",
-          "37幻.节气谷",
-          "38神.天地盟",
-          "39神.无极宗",
-          "40神.帝岚殿",
-          "41神.逍遥林",
-          "42神.梅花庵"
-         ]
-        },
-        {
-         "key": "jing_ying_2_mo_shi",
-         "label": "",
-         "type": "choice",
-         "default": "单刷",
-         "options": [
-          "单刷",
-          "队长"
-         ]
-        },
-        {
-         "key": "jing_ying_2_ci_shu",
-         "label": "",
-         "type": "choice",
-         "default": "20",
-         "options": [
-          "1",
-          "2",
-          "3",
-          "5",
-          "10",
-          "15",
-          "20",
-          "30",
-          "50",
-          "99"
-         ],
-         "unit": "次"
-        }
-       ]
-      },
-      {
-       "id": "jing_ying_3",
-       "kind": "line",
-       "items": [
-        {
-         "key": "jing_ying_3",
-         "label": "精英3",
-         "type": "bool",
-         "default": false
-        },
-        {
-         "key": "jing_ying_3_guan_qia",
-         "label": "",
-         "type": "choice",
-         "default": "23仙.青云宗",
-         "options": [
-          "1.杏花村",
-          "2.丐帮",
-          "3.峨眉派",
-          "4.齐云山",
-          "5.武当山",
-          "6.少林派",
-          "7.扶摇宫",
-          "8.紫禁之巅",
-          "9.凌波门",
-          "10.金刚密宗",
-          "11.昆仑",
-          "12.极乐门",
-          "13.拜火教",
-          "14.五仙教",
-          "15.水月仙源",
-          "16.蜀山",
-          "17.舍诏宝船",
-          "18.崇圣寺",
-          "19.飞狐岭",
-          "20.两界山",
-          "21仙.七玄派",
-          "22仙.枫叶谷",
-          "23仙.青云宗",
-          "24魔.鬼王殿",
-          "25仙.秦楚门",
-          "26仙.风云城",
-          "27魔.兰若寺",
-          "28仙.金山镇",
-          "29仙.武帝墓",
-          "30仙.极乐长安",
-          "31幻.墨门",
-          "32幻.血刀谷",
-          "33幻.六扇门",
-          "34幻.龙湖客栈",
-          "35幻.平海府",
-          "36幻.行侠岛",
-          "37幻.节气谷",
-          "38神.天地盟",
-          "39神.无极宗",
-          "40神.帝岚殿",
-          "41神.逍遥林",
-          "42神.梅花庵"
-         ]
-        },
-        {
-         "key": "jing_ying_3_mo_shi",
-         "label": "",
-         "type": "choice",
-         "default": "单刷",
-         "options": [
-          "单刷",
-          "队长"
-         ]
-        },
-        {
-         "key": "jing_ying_3_ci_shu",
-         "label": "",
-         "type": "choice",
-         "default": "20",
-         "options": [
-          "1",
-          "2",
-          "3",
-          "5",
-          "10",
-          "15",
-          "20",
-          "30",
-          "50",
-          "99"
-         ],
-         "unit": "次"
-        }
-       ]
-      },
-      {
-       "id": "jing_ying_4",
-       "kind": "line",
-       "items": [
-        {
-         "key": "jing_ying_4",
-         "label": "精英4",
-         "type": "bool",
-         "default": false
-        },
-        {
-         "key": "jing_ying_4_guan_qia",
-         "label": "",
-         "type": "choice",
-         "default": "24魔.鬼王殿",
-         "options": [
-          "1.杏花村",
-          "2.丐帮",
-          "3.峨眉派",
-          "4.齐云山",
-          "5.武当山",
-          "6.少林派",
-          "7.扶摇宫",
-          "8.紫禁之巅",
-          "9.凌波门",
-          "10.金刚密宗",
-          "11.昆仑",
-          "12.极乐门",
-          "13.拜火教",
-          "14.五仙教",
-          "15.水月仙源",
-          "16.蜀山",
-          "17.舍诏宝船",
-          "18.崇圣寺",
-          "19.飞狐岭",
-          "20.两界山",
-          "21仙.七玄派",
-          "22仙.枫叶谷",
-          "23仙.青云宗",
-          "24魔.鬼王殿",
-          "25仙.秦楚门",
-          "26仙.风云城",
-          "27魔.兰若寺",
-          "28仙.金山镇",
-          "29仙.武帝墓",
-          "30仙.极乐长安",
-          "31幻.墨门",
-          "32幻.血刀谷",
-          "33幻.六扇门",
-          "34幻.龙湖客栈",
-          "35幻.平海府",
-          "36幻.行侠岛",
-          "37幻.节气谷",
-          "38神.天地盟",
-          "39神.无极宗",
-          "40神.帝岚殿",
-          "41神.逍遥林",
-          "42神.梅花庵"
-         ]
-        },
-        {
-         "key": "jing_ying_4_mo_shi",
-         "label": "",
-         "type": "choice",
-         "default": "单刷",
-         "options": [
-          "单刷",
-          "队长"
-         ]
-        },
-        {
-         "key": "jing_ying_4_ci_shu",
          "label": "",
          "type": "choice",
          "default": "20",
@@ -493,20 +220,174 @@
         }
        ],
        "id": "yi_jian_xia_yi"
+      },
+      {
+       "kind": "card",
+       "check": {
+        "key": "mi_jing_xia_yi",
+        "label": "秘境侠义",
+        "type": "bool",
+        "default": false
+       },
+       "note": "发到频道并选择无限时，持续带队",
+       "rows": [
+        {
+         "items": [
+          {
+           "key": "mi_jing_xia_yi_fang_shi",
+           "label": "组队方式",
+           "type": "choice",
+           "default": "接受邀请",
+           "options": [
+            "接受邀请",
+            "邀请别人",
+            "发到家族频道",
+            "发到系统频道"
+           ]
+          }
+         ],
+         "note": ""
+        },
+        {
+         "items": [
+          {
+           "key": "mi_jing_xia_yi_ren_shu",
+           "label": "组队人数",
+           "type": "choice",
+           "default": "2",
+           "options": [
+            "2",
+            "3"
+           ],
+           "unit": "人"
+          }
+         ],
+         "note": "接受邀请不适用"
+        },
+        {
+         "items": [
+          {
+           "key": "mi_jing_xia_yi_man_yuan",
+           "label": "满员等待",
+           "type": "choice",
+           "default": "1分钟",
+           "options": [
+            "30秒",
+            "1分钟",
+            "2分钟",
+            "3分钟",
+            "5分钟",
+            "一直等"
+           ]
+          }
+         ],
+         "note": "3 人未满，超时直接开始"
+        },
+        {
+         "items": [
+          {
+           "key": "mi_jing_xia_yi_ci_shu",
+           "label": "次数",
+           "type": "choice",
+           "default": "10",
+           "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "无限"
+           ],
+           "unit": "次"
+          }
+         ],
+         "note": ""
+        },
+        {
+         "items": [
+          {
+           "key": "mi_jing_xia_yi_deng_dai",
+           "label": "等待超时",
+           "type": "choice",
+           "default": "3",
+           "options": [
+            "1",
+            "2",
+            "3",
+            "5",
+            "10",
+            "15",
+            "一直等"
+           ],
+           "unit": "分钟"
+          }
+         ],
+         "note": "无人加入时先做其他任务"
+        },
+        {
+         "items": [
+          {
+           "key": "mi_jing_xia_yi_deng_ji",
+           "label": "地图",
+           "type": "choice",
+           "default": "150级",
+           "options": [
+            "150级",
+            "200级"
+           ]
+          }
+         ],
+         "note": "接受邀请不适用"
+        },
+        {
+         "items": [
+          {
+           "key": "mi_jing_xia_yi_nan_du",
+           "label": "难度",
+           "type": "choice",
+           "default": "普通",
+           "options": [
+            "普通",
+            "困难",
+            "炼狱"
+           ]
+          }
+         ],
+         "note": "接受邀请不适用"
+        }
+       ],
+       "id": "mi_jing_xia_yi"
       }
      ]
     },
     {
      "kind": "names",
-     "title": "精英队员",
+     "title": "组队队员",
      "color": "blue",
-     "note": "队长模式邀请的队员",
+     "note": "家族：发到系统频道时的白名单，留空不限制",
      "lists": [
       {
        "key": "jing_ying_dui_yuan",
-       "label": "名称",
+       "label": "精英",
        "type": "words",
        "default": "VIP侠义机"
+      },
+      {
+       "key": "mi_jing_xia_yi_dui_yuan",
+       "label": "秘境",
+       "type": "words",
+       "default": ""
+      },
+      {
+       "key": "mi_jing_xia_yi_jia_zu",
+       "label": "家族",
+       "type": "words",
+       "default": "VIP"
       }
      ]
     }
@@ -531,11 +412,11 @@
      "kind": "card",
      "check": {
       "key": "you_xian_hui_qi_dan",
-      "label": "优先学习回气丹",
+      "label": "使用推荐技能",
       "type": "bool",
       "default": true
      },
-     "note": "战斗中选技能时优先，增加技能持续时间",
+     "note": "主动 3 个，被动 3 个",
      "rows": []
     },
     {
@@ -578,7 +459,8 @@
        "23:00"
       ]
      },
-     "rows": []
+     "rows": [],
+     "note": "到点自动启动脚本，无需提前开始"
     },
     {
      "kind": "card",
@@ -698,6 +580,18 @@
       {
        "key": "chou_mian_fei_ka",
        "label": "免费抽卡",
+       "type": "bool",
+       "default": true
+      },
+      {
+       "key": "fu_li_mian_fei_chou",
+       "label": "福利中心免费抽",
+       "type": "bool",
+       "default": true
+      },
+      {
+       "key": "xia_ke_ling",
+       "label": "侠客令免费奖励",
        "type": "bool",
        "default": true
       }
@@ -1023,6 +917,110 @@
         }
        ],
        "note": "上限内优先挑战战力最高的对手，战力下降后自动改选较弱对手"
+      }
+     ]
+    },
+    {
+     "kind": "card",
+     "check": {
+      "key": "jia_zu_shang_dian",
+      "label": "家族商店自动兑换",
+      "type": "bool",
+      "default": true
+     },
+     "note": "每日一次，仅兑换下方已勾选商品，消耗家族贡献",
+     "rows": []
+    },
+    {
+     "kind": "shops",
+     "shops": [
+      {
+       "title": "家族商店",
+       "note": "消耗家族贡献，每日 5:00 刷新",
+       "groups": [
+        {
+         "title": "外观",
+         "items": [
+          {
+           "key": "jzsd_01",
+           "label": "武器时装宝箱·天域舞仙",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_02",
+           "label": "武器时装宝箱·嘻哈小丑",
+           "type": "bool",
+           "default": false
+          }
+         ]
+        },
+        {
+         "title": "材料",
+         "items": [
+          {
+           "key": "jzsd_03",
+           "label": "随机红色卡牌包",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_04",
+           "label": "天工残卷",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_05",
+           "label": "礼情扇",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_10",
+           "label": "心念书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_11",
+           "label": "捕兽笼",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_12",
+           "label": "萌萌果",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_06",
+           "label": "山洞秘卷",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_07",
+           "label": "随机神兵晶石袋",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_08",
+           "label": "长蛇阵",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "jzsd_09",
+           "label": "引缘玉",
+           "type": "bool",
+           "default": false
+          }
+         ]
+        }
+       ]
       }
      ]
     }
@@ -1485,6 +1483,17 @@
     {
      "kind": "card",
      "check": {
+      "key": "mian_fei_yu_er",
+      "label": "免费鱼饵",
+      "type": "bool",
+      "default": true
+     },
+     "note": "每日领取渔具店 0 金币的普通鱼饵 20 个，不购买其他商品",
+     "rows": []
+    },
+    {
+     "kind": "card",
+     "check": {
       "key": "zi_dong_diao_yu",
       "label": "自动钓鱼",
       "type": "bool",
@@ -1600,6 +1609,12 @@
        "default": true
       },
       {
+       "key": "wen_ding_qun_xiong",
+       "label": "问鼎群雄",
+       "type": "bool",
+       "default": true
+      },
+      {
        "key": "ji_dao",
        "label": "缉盗领奖",
        "type": "bool",
@@ -1620,6 +1635,218 @@
      "names": [
       "江湖任务"
      ]
+    },
+    {
+     "kind": "card",
+     "check": {
+      "key": "xia_yi_dui_huan",
+      "label": "侠义商店自动兑换",
+      "type": "bool",
+      "default": true
+     },
+     "note": "每日一次，仅兑换已勾选商品",
+     "rows": [
+      {
+       "items": [
+        {
+         "key": "xia_yi_dui_huan_shi_jian",
+         "label": "执行时间",
+         "type": "choice",
+         "default": "14:00",
+         "options": [
+          "06:00",
+          "07:00",
+          "08:00",
+          "09:00",
+          "10:00",
+          "11:00",
+          "12:00",
+          "13:00",
+          "14:00",
+          "15:00",
+          "16:00",
+          "17:00",
+          "18:00",
+          "19:00",
+          "20:00",
+          "21:00",
+          "22:00",
+          "23:00"
+         ]
+        }
+       ],
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "shops",
+     "shops": [
+      {
+       "title": "侠义兑换",
+       "note": "消耗侠义值，每日 5:00 刷新",
+       "groups": [
+        {
+         "title": "每日",
+         "items": [
+          {
+           "key": "xia_yi_shang_dian",
+           "label": "小玉叶",
+           "type": "bool",
+           "default": true
+          }
+         ]
+        },
+        {
+         "title": "外观",
+         "items": [
+          {
+           "key": "whg_xy_01",
+           "label": "武器时装宝箱·天域舞仙",
+           "type": "bool",
+           "default": false
+          }
+         ]
+        },
+        {
+         "title": "经书",
+         "items": [
+          {
+           "key": "whg_xy_02",
+           "label": "伏魔棍法经书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_03",
+           "label": "排山倒海经书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_04",
+           "label": "红尘如梦经书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_05",
+           "label": "点仓剑法经书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_06",
+           "label": "苍龙归墟经书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_07",
+           "label": "金身不坏经书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_08",
+           "label": "傲天重枪经书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_09",
+           "label": "霸王枪法经书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_10",
+           "label": "百里飞剑经书",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_11",
+           "label": "独步弓法经书",
+           "type": "bool",
+           "default": false
+          }
+         ]
+        },
+        {
+         "title": "材料",
+         "items": [
+          {
+           "key": "whg_xy_13",
+           "label": "紫桑葚",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_14",
+           "label": "萌萌果",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_15",
+           "label": "苍鹰骨",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_16",
+           "label": "山洞秘卷",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_12",
+           "label": "一品紫金丹",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_18",
+           "label": "捕兽笼",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_17",
+           "label": "蜜灵果",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_19",
+           "label": "桃花珀",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_20",
+           "label": "酒虫珀",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_21",
+           "label": "夜枭软羽",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_xy_22",
+           "label": "白鹰劲羽",
+           "type": "bool",
+           "default": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1639,7 +1866,7 @@
       "type": "bool",
       "default": true
      },
-     "note": "每周一 5:00 后执行",
+     "note": "每周一、周日 14:00 执行一次",
      "rows": [
       {
        "label": "购买数量",
@@ -1649,7 +1876,7 @@
       {
        "label": "积分不足的商品",
        "items": [],
-       "note": "每天 14:00 后空闲时重试一次"
+       "note": "周日再次兑换"
       }
      ]
     },
@@ -1883,105 +2110,6 @@
           {
            "key": "whg_hc_03",
            "label": "神秘灵珠袋",
-           "type": "bool",
-           "default": false
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "title": "地窟商店",
-       "note": "消耗矿晶",
-       "groups": [
-        {
-         "title": "精魄",
-         "items": [
-          {
-           "key": "whg_dk_02",
-           "label": "龙太子精魄",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "di_ku_da_ji",
-           "label": "妲己精魄",
-           "type": "bool",
-           "default": false
-          }
-         ]
-        },
-        {
-         "title": "材料",
-         "items": [
-          {
-           "key": "di_ku_xian_ling",
-           "label": "仙灵之石",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_dk_07",
-           "label": "寒冰铁",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_dk_06",
-           "label": "乌兹钢",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_dk_05",
-           "label": "紫云金",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_dk_04",
-           "label": "造化仙经",
-           "type": "bool",
-           "default": false
-          }
-         ]
-        },
-        {
-         "title": "宝箱",
-         "items": [
-          {
-           "key": "whg_dk_13",
-           "label": "下品丹药宝箱",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_dk_12",
-           "label": "中品丹药宝箱",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_dk_10",
-           "label": "1级随机宝石箱",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_dk_11",
-           "label": "上品丹药宝箱",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_dk_09",
-           "label": "2级随机宝石箱",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_dk_08",
-           "label": "3级随机宝石箱",
            "type": "bool",
            "default": false
           }
@@ -2281,170 +2409,6 @@
        ]
       },
       {
-       "title": "侠义兑换",
-       "note": "消耗侠义值",
-       "groups": [
-        {
-         "title": "每日",
-         "items": [
-          {
-           "key": "xia_yi_shang_dian",
-           "label": "小玉叶",
-           "type": "bool",
-           "default": true
-          }
-         ]
-        },
-        {
-         "title": "外观",
-         "items": [
-          {
-           "key": "whg_xy_01",
-           "label": "武器时装宝箱·天域舞仙",
-           "type": "bool",
-           "default": false
-          }
-         ]
-        },
-        {
-         "title": "经书",
-         "items": [
-          {
-           "key": "whg_xy_02",
-           "label": "伏魔棍法经书",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_03",
-           "label": "排山倒海经书",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_04",
-           "label": "红尘如梦经书",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_05",
-           "label": "点仓剑法经书",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_06",
-           "label": "苍龙归墟经书",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_07",
-           "label": "金身不坏经书",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_08",
-           "label": "傲天重枪经书",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_09",
-           "label": "霸王枪法经书",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_10",
-           "label": "百里飞剑经书",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_11",
-           "label": "独步弓法经书",
-           "type": "bool",
-           "default": false
-          }
-         ]
-        },
-        {
-         "title": "材料",
-         "items": [
-          {
-           "key": "whg_xy_13",
-           "label": "紫桑葚",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_14",
-           "label": "萌萌果",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_15",
-           "label": "苍鹰骨",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_16",
-           "label": "山洞秘卷",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_12",
-           "label": "一品紫金丹",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_18",
-           "label": "捕兽笼",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_17",
-           "label": "蜜灵果",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_19",
-           "label": "桃花珀",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_20",
-           "label": "酒虫珀",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_21",
-           "label": "夜枭软羽",
-           "type": "bool",
-           "default": false
-          },
-          {
-           "key": "whg_xy_22",
-           "label": "白鹰劲羽",
-           "type": "bool",
-           "default": false
-          }
-         ]
-        }
-       ]
-      },
-      {
        "title": "门派兑换",
        "note": "消耗门派贡献",
        "groups": [
@@ -2617,23 +2581,6 @@
         }
        ],
        "note": ""
-      },
-      {
-       "items": [
-        {
-         "key": "yao_wang_ci_shu",
-         "label": "次数",
-         "type": "choice",
-         "default": "1",
-         "options": [
-          "1",
-          "2",
-          "3"
-         ],
-         "unit": "次"
-        }
-       ],
-       "note": ""
       }
      ]
     },
@@ -2647,6 +2594,153 @@
      },
      "note": "12:00 开启，镐头耗尽后结束",
      "rows": []
+    },
+    {
+     "kind": "card",
+     "check": {
+      "key": "di_ku_dui_huan",
+      "label": "地窟商店自动兑换",
+      "type": "bool",
+      "default": true
+     },
+     "note": "每日检查，本期买满后停止",
+     "rows": [
+      {
+       "items": [
+        {
+         "key": "di_ku_dui_huan_shi_jian",
+         "label": "执行时间",
+         "type": "choice",
+         "default": "14:00",
+         "options": [
+          "06:00",
+          "07:00",
+          "08:00",
+          "09:00",
+          "10:00",
+          "11:00",
+          "12:00",
+          "13:00",
+          "14:00",
+          "15:00",
+          "16:00",
+          "17:00",
+          "18:00",
+          "19:00",
+          "20:00",
+          "21:00",
+          "22:00",
+          "23:00"
+         ]
+        }
+       ],
+       "note": ""
+      }
+     ]
+    },
+    {
+     "kind": "shops",
+     "shops": [
+      {
+       "title": "地窟商店",
+       "note": "消耗矿晶，每周一、周五 5:00 刷新",
+       "groups": [
+        {
+         "title": "精魄",
+         "items": [
+          {
+           "key": "whg_dk_02",
+           "label": "龙太子精魄",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "di_ku_da_ji",
+           "label": "妲己精魄",
+           "type": "bool",
+           "default": false
+          }
+         ]
+        },
+        {
+         "title": "材料",
+         "items": [
+          {
+           "key": "di_ku_xian_ling",
+           "label": "仙灵之石",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_dk_07",
+           "label": "寒冰铁",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_dk_06",
+           "label": "乌兹钢",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_dk_05",
+           "label": "紫云金",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_dk_04",
+           "label": "造化仙经",
+           "type": "bool",
+           "default": false
+          }
+         ]
+        },
+        {
+         "title": "宝箱",
+         "items": [
+          {
+           "key": "whg_dk_13",
+           "label": "下品丹药宝箱",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_dk_12",
+           "label": "中品丹药宝箱",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_dk_10",
+           "label": "1级随机宝石箱",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_dk_11",
+           "label": "上品丹药宝箱",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_dk_09",
+           "label": "2级随机宝石箱",
+           "type": "bool",
+           "default": false
+          },
+          {
+           "key": "whg_dk_08",
+           "label": "3级随机宝石箱",
+           "type": "bool",
+           "default": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "kind": "card",
@@ -3114,6 +3208,108 @@
        "label": "五点前扫荡",
        "type": "bool",
        "default": false
+      }
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "滑动调试",
+     "note": "仅刷前 10 名时生效，稳定后移除",
+     "rows": [
+      {
+       "items": [
+        {
+         "key": "pai_wei_shi_hua",
+         "label": "试滑（皇城只滑动识别，不挑战）",
+         "type": "bool",
+         "default": false
+        }
+       ],
+       "note": "结果见日志"
+      },
+      {
+       "items": [
+        {
+         "key": "pai_wei_hua_ju_li",
+         "label": "滑动距离",
+         "type": "choice",
+         "default": "80",
+         "options": [
+          "40",
+          "60",
+          "80",
+          "100",
+          "120",
+          "150",
+          "200"
+         ],
+         "unit": "像素"
+        }
+       ],
+       "note": ""
+      },
+      {
+       "items": [
+        {
+         "key": "pai_wei_hua_shi_jian",
+         "label": "滑动用时",
+         "type": "choice",
+         "default": "0.8",
+         "options": [
+          "0.3",
+          "0.5",
+          "0.8",
+          "1",
+          "1.5",
+          "2",
+          "3"
+         ],
+         "unit": "秒"
+        }
+       ],
+       "note": ""
+      },
+      {
+       "items": [
+        {
+         "key": "pai_wei_ting_wen",
+         "label": "停稳等待",
+         "type": "choice",
+         "default": "0.8",
+         "options": [
+          "0.3",
+          "0.5",
+          "0.8",
+          "1",
+          "1.5",
+          "2",
+          "3"
+         ],
+         "unit": "秒"
+        }
+       ],
+       "note": ""
+      },
+      {
+       "items": [
+        {
+         "key": "pai_wei_shua_deng",
+         "label": "刷新等待",
+         "type": "choice",
+         "default": "1",
+         "options": [
+          "0",
+          "0.5",
+          "1",
+          "1.5",
+          "2",
+          "3",
+          "5"
+         ],
+         "unit": "秒"
+        }
+       ],
+       "note": ""
       }
      ]
     },
